@@ -37,5 +37,5 @@ The game includes three difficulty levels, wall customization, and a clean user 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/snake-game.git
+git clone https://github.com/AshwinSharma0/snake-game.git
 cd snake-game
